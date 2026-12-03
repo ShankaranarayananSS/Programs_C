@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main(){
   int day;
-  printf("Enter day:");
+  printf("Enter day number:");
   scanf("%d",&day);
   
   switch(day){
